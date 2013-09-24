@@ -1,4 +1,3 @@
 foo
-lorem
-
-Ipsum
+bar
+baz
