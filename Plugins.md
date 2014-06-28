@@ -7,10 +7,10 @@ JavaScript is a very flexible language, which means people write it in many diff
  - [rocambole-commafirst](https://github.com/AWinterman/rocambole-commafirst/)
    - rewrites program following the comma-first style.
 
-## Plugin whishlist
+## Wish List
 
 List of plugins that we would like to see developed/maintained:
 
- - [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines.
+ - [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
  - keep [objects](https://github.com/millermedeiros/esformatter/issues/73) and [arrays](https://github.com/millermedeiros/esformatter/issues/129#issuecomment-32368375) into a single line if short enough.
  - hard wrap lines if over a certain length.
