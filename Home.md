@@ -1,2 +1,3 @@
  - [Plugins](https://github.com/millermedeiros/esformatter/wiki/Plugins)
  - [Text Editors](https://github.com/millermedeiros/esformatter/wiki/Editor-Usage)
+ - [Projects that are based on esformatter](https://github.com/millermedeiros/esformatter/wiki/Projects-built-on-top-of-esformatter)
