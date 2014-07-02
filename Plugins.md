@@ -6,6 +6,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - enforces coding style that string literals are delimited with single or double quotes.
  - [rocambole-commafirst](https://github.com/AWinterman/rocambole-commafirst/)
    - rewrites program following the comma-first style.
+ - [esformatter-braces](https://github.com/pgilad/esformatter-braces)
+   - enforces braces around statements.
 
 ## Wish List
 
