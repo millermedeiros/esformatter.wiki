@@ -13,9 +13,9 @@ JavaScript is a very flexible language, which means people write it in many diff
 
 List of plugins that we would like to see developed/maintained:
 
- - [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
- - keep [objects](https://github.com/millermedeiros/esformatter/issues/73) and [arrays](https://github.com/millermedeiros/esformatter/issues/129#issuecomment-32368375) into a single line if short enough.
- - hard wrap lines if over a certain length.
- - [enforce braces in conditionals/loops/scopes](https://github.com/millermedeiros/esformatter/issues/186)
+ - [ ] [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
+ - [ ] keep [objects](https://github.com/millermedeiros/esformatter/issues/73) and [arrays](https://github.com/millermedeiros/esformatter/issues/129#issuecomment-32368375) into a single line if short enough.
+ - [ ] hard wrap lines if over a certain length.
+ - [x] [enforce braces in conditionals/loops/scopes](https://github.com/millermedeiros/esformatter/issues/186)
 
 We are also flagging any issues that could/should be implemented as a plugin with the tag [plugins-wishlist](https://github.com/millermedeiros/esformatter/issues?labels=plugins-wishlist&state=closed)
