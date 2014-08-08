@@ -8,7 +8,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - rewrites program following the comma-first style.
  - [esformatter-braces](https://github.com/pgilad/esformatter-braces)
    - enforces braces around statements.
- - [esformatter-semicolons](https://github.com/bulyshko/esformatter-semicolons) - adds missing and removes unnecessary semicolons.
+ - [esformatter-semicolons](https://github.com/bulyshko/esformatter-semicolons) 
+   - adds missing and removes unnecessary semicolons.
 
 ## Wish List
 
