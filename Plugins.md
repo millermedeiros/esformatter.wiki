@@ -10,6 +10,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - enforces braces around statements.
  - [esformatter-semicolons](https://github.com/bulyshko/esformatter-semicolons) 
    - adds missing and removes unnecessary semicolons.
+ - [esformatter-dot-notation](https://github.com/pgilad/esformatter-dot-notation)
+   - transform `obj['property']` into `obj.property` for valid string literals.
 
 ## Wish List
 
