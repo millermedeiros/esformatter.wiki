@@ -22,6 +22,7 @@ List of plugins that we would like to see developed/maintained:
  - [ ] hard wrap lines if over a certain length.
  - [x] [enforce braces in conditionals/loops/scopes](https://github.com/millermedeiros/esformatter/issues/186)
  - [ ] [custom indent levels for chained expression](https://github.com/millermedeiros/esformatter/issues/188)
+ - [ ] [sort variables and properties](https://github.com/millermedeiros/esformatter/issues/215)
 
 If you're interested in writing a plugin, check out the [documentation on writing plugins](https://github.com/millermedeiros/esformatter#plugins).
 
