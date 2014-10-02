@@ -1,8 +1,5 @@
-Since esformatter is available as a command-line tool, it can be used in any editor that supports external shell commnads
+Since esformatter is available as a command-line tool, it can be used in any editor that supports external shell commands.
 
-# Vim
-See this gist for instructions [https://gist.github.com/nisaacson/6939960](https://gist.github.com/nisaacson/6939960)
-
-# Sublime Text
-
- - https://github.com/piuccio/sublime-esformatter
+- Vim - [https://gist.github.com/nisaacson/6939960](https://gist.github.com/nisaacson/6939960)
+- Sublime Text - [sublime-esformatter](https://github.com/piuccio/sublime-esformatter)
+- Atom - [atom-esformatter](https://github.com/sindresorhus/atom-esformatter)
