@@ -16,6 +16,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - transform array and object constructors to literal notations. (example: `new Object()` => `{}`)
  - [esformatter-parseint](https://github.com/kewah/esformatter-parseint)
    - adds the radix parameter to parseInt
+ - [esformatter-onevar](https://github.com/brix/esformatter-onevar)
+   - hoist all variables declarations to top of function scope.
 
 ## Wish List
 
