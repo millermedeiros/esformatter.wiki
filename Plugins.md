@@ -14,6 +14,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - transform `obj['property']` into `obj.property` for valid string literals.
  - [esformatter-literal-notation](https://github.com/kewah/esformatter-literal-notation)
    - transform array and object constructors to literal notations. (example: `new Object()` => `{}`)
+ - [esformatter-parseint](https://github.com/kewah/esformatter-parseint)
+   - adds the radix parameter to parseInt
 
 ## Wish List
 
