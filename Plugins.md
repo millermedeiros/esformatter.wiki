@@ -18,6 +18,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - adds the radix parameter to parseInt
  - [esformatter-onevar](https://github.com/brix/esformatter-onevar)
    - hoist all variables declarations to top of function scope.
+ - [esformatter-var-each](https://github.com/twolfson/esformatter-var-each)
+   - expand all comma-based `var` statements into multiple `var` statements
 
 ## Wish List
 
