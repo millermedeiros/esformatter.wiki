@@ -20,6 +20,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - hoist all variables declarations to top of function scope.
  - [esformatter-var-each](https://github.com/twolfson/esformatter-var-each)
    - expand all comma-based `var` statements into multiple `var` statements
+ - [esformatter-phonetic](https://github.com/twolfson/esformatter-phonetic)
+   - rename variables to pronouncable names. useful for obfuscated scripts.
 
 ## Wish List
 
