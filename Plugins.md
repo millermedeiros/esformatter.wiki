@@ -24,6 +24,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - rename variables to pronouncable names. useful for obfuscated scripts.
  - [esformatter-rename](https://github.com/twolfson/esformatter-rename)
    - rename variables, parameters, and labels to whatever you want.
+ - [esformatter-eol-last](https://github.com/briandipalma/esformatter-eol-last)
+   - add newline to end of formatted file if one is missing.
 
 ## Wish List
 
