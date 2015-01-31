@@ -26,6 +26,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - rename variables, parameters, and labels to whatever you want.
  - [esformatter-eol-last](https://github.com/briandipalma/esformatter-eol-last)
    - add newline to end of formatted file if one is missing.
+ - [esformatter-spaced-lined-comment](https://github.com/briandipalma/esformatter-spaced-lined-comment)
+   - add space to line comments, fixes ESLint `spaced-lined-comment` rule failures.
 
 ## Wish List
 
