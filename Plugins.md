@@ -28,6 +28,9 @@ JavaScript is a very flexible language, which means people write it in many diff
    - add newline to end of formatted file if one is missing.
  - [esformatter-spaced-lined-comment](https://github.com/briandipalma/esformatter-spaced-lined-comment)
    - add space to line comments, fixes ESLint `spaced-lined-comment` rule failures.
+ - [esformatter-use-strict](https://github.com/briandipalma/esformatter-use-strict)
+   - makes sure there is only one 'use strict' statement in a module and it's the first statement.
+
 
 ## Wish List
 
