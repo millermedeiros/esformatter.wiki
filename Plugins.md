@@ -30,6 +30,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - add space to line comments, fixes ESLint `spaced-lined-comment` rule failures.
  - [esformatter-use-strict](https://github.com/briandipalma/esformatter-use-strict)
    - makes sure there is only one 'use strict' statement in a module and it's the first statement.
+ - [esformatter-quote-props](https://github.com/briandipalma/esformatter-quote-props)
+   - fixes ESLint `quote-props` rule by removing quotes around props that don't need quotes.
 
 
 ## Wish List
