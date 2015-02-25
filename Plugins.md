@@ -32,6 +32,10 @@ JavaScript is a very flexible language, which means people write it in many diff
    - makes sure there is only one 'use strict' statement in a module and it's the first statement.
  - [esformatter-quote-props](https://github.com/briandipalma/esformatter-quote-props)
    - fixes ESLint `quote-props` rule by removing quotes around props that don't need quotes.
+ - [esformatter-shebang-ignore](https://www.npmjs.com/package/esformatter-shebang-ignore)
+   - allows esformatter to apply its magic on files that contain shebang lines (`#!/usr/bin node` i.e.)
+ - [esformatter-jsx-ignore](https://www.npmjs.com/package/esformatter-jsx-ignore)
+   - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file)
 
 
 ## Wish List
