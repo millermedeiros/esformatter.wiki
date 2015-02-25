@@ -47,4 +47,4 @@ List of plugins that we would like to see developed/maintained:
 
 If you're interested in writing a plugin, check out the [documentation on writing plugins](https://github.com/millermedeiros/esformatter#plugins).
 
-We are also flagging any issues that could/should be implemented as a plugin with the tag [plugins-wishlist](https://github.com/millermedeiros/esformatter/issues?labels=plugins-wishlist&state=closed)
+We are also flagging any issues that could/should be implemented as a plugin with the tag [plugins-wishlist](https://github.com/millermedeiros/esformatter/issues?labels=plugins-wishlist&state=open)
