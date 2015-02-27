@@ -35,7 +35,7 @@ JavaScript is a very flexible language, which means people write it in many diff
  - [esformatter-shebang-ignore](https://www.npmjs.com/package/esformatter-shebang-ignore)
    - allows esformatter to apply its magic on files that contain shebang lines (`#!/usr/bin node` i.e.)
  - [esformatter-jsx-ignore](https://www.npmjs.com/package/esformatter-jsx-ignore)
-   - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file)
+   - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file as defined in your esformatter configuration)
 
 
 ## Wish List
