@@ -37,7 +37,7 @@ JavaScript is a very flexible language, which means people write it in many diff
  - [esformatter-jsx-ignore](https://www.npmjs.com/package/esformatter-jsx-ignore)
    - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file as defined in your esformatter configuration)
  - [esformatter-jsx](https://www.npmjs.com/package/esformatter-jsx)
-   - allows esformatter to format files that contain **Facebook React jsx syntax**, using the html beautifier from `js-beautify`. 
+   - allows esformatter to format files that contain **Facebook React jsx syntax**, using the html beautifier from `js-beautify` to format the HTML Like jsx blocks. 
 
 
 ## Wish List
