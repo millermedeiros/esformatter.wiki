@@ -38,6 +38,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file as defined in your esformatter configuration)
  - [esformatter-jsx](https://www.npmjs.com/package/esformatter-jsx)
    - allows esformatter to format files that contain **Facebook React jsx syntax**, using the html beautifier from `js-beautify` to format the HTML Like jsx blocks. 
+ - [esformatter-special-bangs](https://www.npmjs.com/package/esformatter-special-bangs)
+   - a very simple plugin to insert a space after groups of negation operators, but not affect other unary expressions  
 
 
 ## Wish List
