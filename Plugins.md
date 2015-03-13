@@ -40,7 +40,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - allows esformatter to format files that contain **Facebook React jsx syntax**, using the html beautifier from `js-beautify` to format the HTML Like jsx blocks. 
  - [esformatter-special-bangs](https://www.npmjs.com/package/esformatter-special-bangs)
    - a very simple plugin to insert a space after groups of negation operators, but not affect other unary expressions  
-
+ - [esformatter-jquery-chain](https://www.npmjs.com/package/esformatter-jquery-chain)
+   - formatting chained member expressions according to the jQuery style guide, with traversal methods like find() adding additional indent
 
 ## Wish List
 
@@ -50,7 +51,6 @@ List of plugins that we would like to see developed/maintained:
  - [ ] keep [objects](https://github.com/millermedeiros/esformatter/issues/73) and [arrays](https://github.com/millermedeiros/esformatter/issues/129#issuecomment-32368375) into a single line if short enough.
  - [ ] hard wrap lines if over a certain length.
  - [x] [enforce braces in conditionals/loops/scopes](https://github.com/millermedeiros/esformatter/issues/186)
- - [ ] [custom indent levels for chained expression](https://github.com/millermedeiros/esformatter/issues/188)
  - [ ] [sort variables and properties](https://github.com/millermedeiros/esformatter/issues/215)
 
 If you're interested in writing a plugin, check out the [documentation on writing plugins](https://github.com/millermedeiros/esformatter#plugins).
