@@ -6,5 +6,6 @@
  - [vim-esformatter](https://github.com/millermedeiros/vim-esformatter) - integrates esformatter into vim
  - [gulp-esformatter](https://github.com/sindresorhus/gulp-esformatter) - gulp plugin
  - [broccoli-esformatter](https://github.com/shinnn/broccoli-esformatter) - Broccoli plugin
+ - [standard-format](https://github.com/maxogden/standard-format) - opinionated esformatter version (no configs) to match the *standard* code style
 
 and probably many more: https://www.npmjs.org/browse/depended/esformatter
