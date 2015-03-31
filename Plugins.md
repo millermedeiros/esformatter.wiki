@@ -44,6 +44,9 @@ JavaScript is a very flexible language, which means people write it in many diff
    - a very simple plugin to insert a space after groups of negation operators, but not affect other unary expressions  
  - [esformatter-jquery-chain](https://www.npmjs.com/package/esformatter-jquery-chain)
    - formatting chained member expressions according to the jQuery style guide, with traversal methods like find() adding additional indent
+ - [esformatter-remove-trailing-commas](https://github.com/kewah/esformatter-remove-trailing-commas)
+   - remove trailing commas (object & array)  
+
 
 ## Wish List
 
