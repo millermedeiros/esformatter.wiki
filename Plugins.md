@@ -45,18 +45,17 @@ JavaScript is a very flexible language, which means people write it in many diff
  - [esformatter-jquery-chain](https://www.npmjs.com/package/esformatter-jquery-chain)
    - formatting chained member expressions according to the jQuery style guide, with traversal methods like find() adding additional indent
  - [esformatter-remove-trailing-commas](https://github.com/kewah/esformatter-remove-trailing-commas)
-   - remove trailing commas (object & array)  
-
+   - remove trailing commas (object & array)
+ - [esformatter-collapse-objects](https://github.com/wbinnssmith/esformatter-collapse-objects)
+   - conditionally collapse object and array literals on a single line
 
 ## Wish List
 
 List of plugins that we would like to see developed/maintained:
 
- - [ ] [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
- - [ ] keep [objects](https://github.com/millermedeiros/esformatter/issues/73) and [arrays](https://github.com/millermedeiros/esformatter/issues/129#issuecomment-32368375) into a single line if short enough.
- - [ ] hard wrap lines if over a certain length.
- - [x] [enforce braces in conditionals/loops/scopes](https://github.com/millermedeiros/esformatter/issues/186)
- - [ ] [sort variables and properties](https://github.com/millermedeiros/esformatter/issues/215)
+ - [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
+ - hard wrap lines if over a certain length.
+ - [sort variables and properties](https://github.com/millermedeiros/esformatter/issues/215)
 
 If you're interested in writing a plugin, check out the [documentation on writing plugins](https://github.com/millermedeiros/esformatter#plugins).
 
