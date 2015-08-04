@@ -1,5 +1,9 @@
 JavaScript is a very flexible language, which means people write it in many different ways, since adding support for every single kind of style would be impossible, we decided to introduce plugins; that should give enough flexibility to tailor the formatting to match the craziest needs.
 
+## Plugin search
+
+[@pgilad](https://github.com/pgilad) created an user interface to search all the packages on npm with the `esformatter-plugin` keyword: http://pgilad.github.io/esformatter-plugins/ so if you're creating a new plugin please add it to your `package.json`
+
 ## List of plugins curated by the community:
 
  - [esformatter-quotes](https://github.com/millermedeiros/esformatter-quotes)
@@ -36,8 +40,10 @@ JavaScript is a very flexible language, which means people write it in many diff
    - fixes ESLint `quote-props` rule by removing quotes around props that don't need quotes.
  - [esformatter-shebang-ignore](https://www.npmjs.com/package/esformatter-shebang-ignore)
    - allows esformatter to apply its magic on files that contain shebang lines (`#!/usr/bin node` i.e.)
+   - **important:** not needed after v0.6.0
  - [esformatter-jsx-ignore](https://www.npmjs.com/package/esformatter-jsx-ignore)
    - allows esformatter to format files that contain **Facebook React jsx syntax** (ignoring the blocks, but beautifying the rest of the file as defined in your esformatter configuration)
+   - **important:** not needed after v0.7.0
  - [esformatter-jsx](https://www.npmjs.com/package/esformatter-jsx)
    - allows esformatter to format files that contain **Facebook React jsx syntax**, using the html beautifier from `js-beautify` to format the HTML Like jsx blocks. 
  - [esformatter-special-bangs](https://www.npmjs.com/package/esformatter-special-bangs)
