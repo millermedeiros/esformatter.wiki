@@ -54,6 +54,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - remove trailing commas (object & array)
  - [esformatter-collapse-objects](https://github.com/wbinnssmith/esformatter-collapse-objects)
    - conditionally collapse object and array literals on a single line
+ - [es-strip-semicolons](https://github.com/nilsboy/es-strip-semicolons)
+   - Strip unnecessary semicolons from Ecmascript code
 
 ## Wish List
 
