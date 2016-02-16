@@ -64,7 +64,7 @@ JavaScript is a very flexible language, which means people write it in many diff
 List of plugins that we would like to see developed/maintained:
 
  - [normalize comments](https://github.com/millermedeiros/esformatter/issues/163#issuecomment-47132477) at the end/beginning of lines/blocks.
- - hard wrap lines if over a certain length.
+ - [hard wrap lines if over a certain length](https://github.com/millermedeiros/esformatter/issues/409).
  - [sort variables and properties](https://github.com/millermedeiros/esformatter/issues/215)
 
 If you're interested in writing a plugin, check out the [documentation on writing plugins](https://github.com/millermedeiros/esformatter#plugins).
