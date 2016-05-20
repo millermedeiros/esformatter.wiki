@@ -58,6 +58,18 @@ JavaScript is a very flexible language, which means people write it in many diff
    - Strip unnecessary semicolons from Ecmascript code
  - [esformatter-flow](https://github.com/millermedeiros/esformatter-flow)
    - format [Flow](http://flowtype.org/) type annotations.
+ - [esformatter-curly](https://github.com/magicdawn/esformatter-curly)
+   - keep the multiline `import`, if it was multiline
+       ```js
+       import {
+         x as X,
+         y as Y
+       } from 'some module'
+       ```
+   - keep simple object inline, if it was inline
+       ```js
+       const o = { name: 'foo' };
+       ```
 
 ## Wish List
 
