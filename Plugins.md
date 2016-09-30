@@ -56,6 +56,8 @@ JavaScript is a very flexible language, which means people write it in many diff
    - conditionally collapse object and array literals on a single line
  - [es-strip-semicolons](https://github.com/nilsboy/es-strip-semicolons)
    - Strip unnecessary semicolons from Ecmascript code
+ - [esformatter-asi](https://github.com/nathanboktae/esformatter-asi)
+   - Esformatter plugin to automatically remove semicolons that would be inserted by ASI rules
  - [esformatter-flow](https://github.com/millermedeiros/esformatter-flow)
    - format [Flow](http://flowtype.org/) type annotations.
  - [esformatter-curly](https://github.com/magicdawn/esformatter-curly)
